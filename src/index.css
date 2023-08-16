@@ -1,8 +1,5 @@
 @import url('Styles/reset.css');
 @import url('Styles/navbar.css');
+@import url('Styles/style.css');
 
-body {
-  color: #141414;
-  font-family: 'Open Sans', sans-serif;
-  background-color: #fff;
-}
+
