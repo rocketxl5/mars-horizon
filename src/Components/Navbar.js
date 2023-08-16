@@ -1,28 +1,36 @@
-import {useRef} from 'react'
+// import {useRef} from 'react'
 import React from 'react'
+import '../css/reset.css';
+import '../css/styles.css';
 
 function Navbar() {
-  const navRef = useRef()
+  // const navRef = useRef()
 
-  const showNavBar = () => {
-    navRef.current.classList.toggle('responsive-nav')
-  }
+  // const showNavBar = () => {
+  //   // navRef.current.classList.toggle('responsive-nav')
+  // }
   return (
-    <header>
-      <h1>My Portfolio</h1>
-      <nav ref={navRef}>
-        <a href="#">Home</a>
-        <a href="#">My Work</a>
-        <a href="#">Blog</a>
-        <a href="#">About</a>
-        <button className="nav-btn nav-close-btn" onClick={showNavBar}>
-        <i className="fas fa-times"></i>
-      </button>
-      </nav>
-      <button className="nav-btn" onClick={showNavBar}>
-        <i className="fa-solid fa-bars"></i>
-      </button>
-    </header>
+    <div className="wrapper">
+      <header>
+        <div className="overlay"></div>
+        <div className="navbar">
+          <h1 className="logo">mars</h1>
+          <input type="checkbox" id="mobile-nav" />
+          <nav>
+            <ul>
+              <li><a href="#"><span>Home</span></a></li>
+              <li><a href="#"><span>Mission</span></a></li>
+              <li><a href="#"><span>Crew</span></a></li>
+              <li><a href="#"><span>Data</span></a></li>
+            </ul>
+
+          </nav>
+          <label htmlFor="mobile-nav" className="mobile-nav-label">
+            <span></span>
+          </label>
+        </div>
+      </header>
+    </div >
   )
 }
 
